@@ -87,8 +87,3 @@ All query definitions are stored in `05_management_queries.sql`, and execution s
 | 13 | Victim Age Group Breakdown | `CASE WHEN`, `AGE`, `EXTRACT`, `GROUP BY` | 3 | `IMG-20261213-WA0016.jpg` |
 | 14 | Above-Average Affected Areas | Scalar subquery (`AVG`), `WHERE >` | 4 | `IMG-20261215-WA0000.jpg` |
 | 15 | Shelter Capacity Classification | `NULLIF`, `ROUND`, `LOWER(TRIM)`, multi-branch `CASE`, `NULLS LAST` | 8 | `IMG-20261215-WA0001.jpg` |
-
-### Minor Query Notes
-- **Query 03:** Filters `lower(v.last_name) NOT IN ('zeynep', 'oğuz')`, matching the submitted screenshot; change to `v.first_name` to exclude those two first names.
-- **Query 05:** Column alias is spelled `"resouce_name"` to match the screenshot.
-- **Query 13:** Category label `'elderly'` is lowercase to match the screenshot.
