@@ -68,7 +68,7 @@ All query definitions are stored in `05_management_queries.sql`, and execution s
 | 03 | Recent Sheltered Victim Check-Ins | 3-table `INNER JOIN`, `INTERVAL`, `LOWER`, `NOT IN`, `NULLS LAST` | 9 | `image_2026-12-13_15-08-21.png` |
 | 04 | Aggregated Disaster Summary | `GROUP BY`, `STRING_AGG`, `COUNT`, `SUM`, `ROUND(AVG)` | 10 | `image_2026-12-13_14-32-13.png` |
 | 05 | Low-Allocation Open Shelters | Double `RIGHT JOIN`, `COALESCE`, `HAVING`, `INITCAP`, `CONCAT_WS` | 11 | `image_2026-12-13_15-40-22.png` |
-| Bonus | High-Risk or Sheltered Cities | `DISTINCT`, `UNION`, `IN` subquery, `ORDER BY` | 7 | `image_8adce4.png` |
+| Bonus | High-Risk or Sheltered Cities | `DISTINCT`, `UNION`, `IN` subquery, `ORDER BY` | 7 | `bonus union.png` |
 
 ### Parsa Roustaei (`Queries_screenshots/parsa queries/`)
 | # | Query Title | Key SQL Features | Rows | Screenshot |
